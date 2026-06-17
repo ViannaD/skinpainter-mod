@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+    modId="skinpainter"
+    version="1.0.0"
+    displayName="Skin Painter"
+    description='''
+        Paint your Minecraft skin in real-time using a color palette!
+        Craft a Magic Brush and open the Skin Painter GUI to customize every pixel of your skin.
+    '''
+    logoFile="skinpainter.png"
+
+[[dependencies.skinpainter]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.skinpainter]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"

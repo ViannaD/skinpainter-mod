@@ -1,0 +1,7 @@
+{
+  "item.skinpainter.magic_brush": "Pincel Mágico",
+  "item.skinpainter.magic_brush.tooltip": "Clique com o botão direito para abrir o Pintor de Skin",
+  "gui.skinpainter.title": "Pintor de Skin",
+  "gui.skinpainter.save": "Salvar & Aplicar",
+  "gui.skinpainter.cancel": "Cancelar"
+}
